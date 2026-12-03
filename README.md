@@ -79,7 +79,7 @@ I built and run the multi-agent workflow used across the platform. I define the 
 <tr><td colspan="2"><a href="https://hal0000.github.io/engineering-portfolio/#digitoy">
 <picture>
 <source media="(max-width: 1011px)" srcset="https://raw.githubusercontent.com/hal0000/hal0000/main/digitoy-downloads-compact.png">
-<img src="./digitoy-downloads.png" width="100%" alt="Seven Digitoy Games titles: 3.4M+ Google Play downloads and about 6.8M estimated across Google Play and the App Store." />
+<img src="./digitoy-downloads.png" width="1200" alt="Seven Digitoy Games titles: 3.4M+ Google Play downloads and about 6.8M estimated across Google Play and the App Store." />
 </picture>
 </a></td></tr>
 <tr><th scope="col" width="38%" align="left">Game · estimated downloads</th><th scope="col" width="62%" align="left">Stores and community</th></tr>
