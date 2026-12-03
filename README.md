@@ -1,8 +1,16 @@
 ## GitHub activity
 
-[![Live GitHub contribution total](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub-contributions-api.jogruber.de%2Fv4%2Fhal0000%3Fy%3Dlast&query=%24.total.lastYear&label=Contributions+%C2%B7+past+year&color=21603B&logo=github&style=flat)](https://github.com/hal0000#js-contribution-activity-description) · [Activity views](https://hal0000.github.io/engineering-portfolio/#activity)
+<p>
+<a href="https://github.com/hal0000#js-contribution-activity-description">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hal0000/hal0000/profile-activity/activity-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hal0000/hal0000/profile-activity/activity-light.svg">
+<img src="https://raw.githubusercontent.com/hal0000/hal0000/profile-activity/activity-light.svg" width="1080" alt="GitHub contribution total and daily activity over the past 365 days. Opens the GitHub activity log." />
+</picture>
+</a>
+</p>
 
-<a href="https://github.com/hal0000#js-contribution-activity-description"><img src="https://ghchart.rshah.org/46a758/hal0000" width="100%" alt="GitHub contribution heatmap for the past year" /></a>
+[Interactive activity · 365 and 90 days](https://hal0000.github.io/engineering-portfolio/#activity)
 
 <p>
 <a href="https://hal0000.github.io/engineering-portfolio/">
@@ -37,16 +45,19 @@ I shipped product analytics in production and built creator import, previews and
 
 ### Agentic engineering
 
-<p>
-<a href="https://hal0000.github.io/engineering-portfolio/#agentic">
-<picture>
-<source media="(max-width: 1011px)" srcset="https://raw.githubusercontent.com/hal0000/hal0000/main/agentic-workflow-compact.png">
-<img src="./agentic-workflow.png" width="100%" alt="Agentic engineering case study: define scope, build and review, verify and release." />
-</picture>
-</a>
-</p>
+I built and run EVE Browser’s multi-agent delivery workflow with Codex. I own the architecture and interfaces, split work into scoped assignments, and use isolated Git worktrees when changes need separate branches. Agents pick up the current revision, project context and acceptance criteria. I review integration-sensitive changes independently and tie release decisions to the exact build, environment and test evidence.
 
-I built and run the multi-agent workflow used across the platform. I define the architecture, interfaces and acceptance criteria, coordinate scoped work with reusable context, review changes independently, and own integration and release decisions. Automated regression gates and revision-specific checks support those decisions.
+#### EVE Browser delivery pipelines
+
+- **Backend APIs and shared contracts** · I version Protobuf contracts, regenerate TypeScript and C# clients, and test compatibility and integration before consumers adopt new versions.
+- **Creator tooling and analytics** · I validate package import, previews and codec switching in an authenticated browser against real services and object storage. I shipped access-scoped analytics for installations, audiences and commerce.
+- **Databases and migrations** · I rehearse MariaDB schema changes on restored data, check row preservation through migration, rollback and reapplication, and gate deployments on the expected schema.
+- **Native in-app purchases** · I implement store receipt validation, purchase and entitlement settlement, and interrupted-checkout recovery. I test receipt replay and track provider acceptance separately.
+- **Volumetric codecs and GPU rendering** · I check C++ decoder output, Unity geometry uploads and GPU shaders against reference output, and use hardware profiling to isolate processing and rendering overhead.
+- **Platform builds and device QA** · I track builds, device tests and store validation per target. I tested in-place upgrades on physical Quest and PICO devices and verified that a Quest upgrade preserved downloaded media.
+- **CI/CD and release verification** · I promote verified backend and web revisions with GitHub Actions and Docker, then check deployed image digests, service readiness and production smoke tests.
+
+[Engineering case study on my portfolio](https://hal0000.github.io/engineering-portfolio/#agentic)
 
 ## Game catalogue
 
